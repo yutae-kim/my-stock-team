@@ -1,0 +1,23 @@
+{
+  "name": "my-stock-team",
+  "owner": {
+    "name": "stock-team"
+  },
+  "metadata": {
+    "description": "한국주식 분석팀 플러그인 설치 카탈로그.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "my-stock-team",
+      "source": "./",
+      "description": "5개 애널리스트 서브에이전트 + PPTX 리포트 스킬 + 워크플로 커맨드(/my-stock-team:stock-report). 학습용 한국주식 리서치.",
+      "version": "1.0.0",
+      "keywords": [
+        "korean-stocks",
+        "equity-research",
+        "pptx"
+      ]
+    }
+  ]
+}

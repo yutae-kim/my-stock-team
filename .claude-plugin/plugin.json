@@ -1,0 +1,15 @@
+{
+  "name": "my-stock-team",
+  "version": "1.0.0",
+  "description": "한국주식 분석팀 — 5개 애널리스트 서브에이전트(펀더멘털·차트·뉴스·리스크·검증), PPTX 리포트 스킬, 협업 워크플로 커맨드 묶음. 학습용.",
+  "author": {
+    "name": "stock-team"
+  },
+  "keywords": [
+    "korean-stocks",
+    "equity-research",
+    "pptx",
+    "subagents",
+    "compliance"
+  ]
+}

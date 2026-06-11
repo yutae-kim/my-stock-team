@@ -1,0 +1,25 @@
+# Secrets — 절대 커밋 금지
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+secrets.*
+credentials.*
+*api*key*
+*token*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 생성 산출물
+reports/*.pptx
+outputs/
+
+# OS
+.DS_Store
+Thumbs.db
